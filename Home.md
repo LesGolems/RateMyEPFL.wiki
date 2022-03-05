@@ -4,7 +4,9 @@
 
 # Summary for Sprint 2
 
-# Mathias (Scrum master)
+#(Scrum master)
+
+# Mathias 
 
 # Nicolas
 
