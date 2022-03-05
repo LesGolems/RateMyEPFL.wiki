@@ -1,9 +1,3 @@
-# RateMyEpfl
-
----
-
-# Summary for Sprint 2
-
 #(Scrum master)
 
 # Mathias 
