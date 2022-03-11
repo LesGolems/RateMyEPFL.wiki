@@ -22,7 +22,7 @@ Next time we will organize more cleverly our tasks to avoid this kind of situati
 
 I worked on implementing authentication for our app. I started by looking at Tequila, but it ended up being a wrong choice. So we decided to use Google Sign in. Implementing this was not too hard, but I had to totally refactor my code to use an interface to facilitate testing, which took a long time. 
 
-I also spent a lot of time reading documentation to learn how to use Hilt for dependency injection.
+I also spent a lot of time reading documentation to learn how to use Hilt for dependency injection, but I learned a lot of tricks that are going to be really useful for testing in our project.
 
 # Nicolas
 This sprint I had to create and design two activities for displaying the courses and the reviews of them.
