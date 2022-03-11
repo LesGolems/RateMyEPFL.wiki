@@ -22,6 +22,11 @@ Next time we will organize more cleverly our tasks to avoid this kind of situati
 # Mathias (Scrum master)
 
 # Nicolas
+This sprint I had to create and design two activities for displaying the courses and the reviews of them.
+I learnt on the Net to use ListView in order to display the courses and the reviews. I stuck to the task without trying to do too much, I must now refactor according to the MVVM. 
+
+As our tasks were strongly related to each other, Alex and I had to at some point merge our two branches together in order to not do some work twice. 
+Nevertheless, the communication was good, the meetings were productive and well organized. 
 
 # Souleyman
 
