@@ -20,7 +20,7 @@ Next time we will organize more cleverly our tasks to avoid this kind of situati
 
 # Mathias (Scrum master)
 
-I worked on implementing authentication for our app. I started by looking at Tequila, but it ended up being a wrong choice. So we decided to use Google Sign in. Implementing this was not too hard, but I had to totally refactor my code to use interface to facilitae testing. 
+I worked on implementing authentication for our app. I started by looking at Tequila, but it ended up being a wrong choice. So we decided to use Google Sign in. Implementing this was not too hard, but I had to totally refactor my code to use an interface to facilitate testing, which took a long time. 
 
 I also spent a lot of time reading documentation to learn how to use Hilt for dependency injection.
 
@@ -34,6 +34,8 @@ Nevertheless, the communication was good, the meetings were productive and well 
 # Souleyman
 
 # Overall team
+
+Our team communication and interaction were really good. We had 3 very effective meeting. On the down side, we chose too much work for this sprint, we decided to slow down for the next sprints.
 
 
 
