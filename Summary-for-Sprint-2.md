@@ -1,4 +1,4 @@
-#Alexandre
+# Alexandre
 
 I had some trouble understanding how the view model works. I needed to read more documentation than I planned. My task was heavy for the first week, and it took me more time than I thought.
 
@@ -14,6 +14,10 @@ I feel like the job separation between us was not so clever which led to some pr
 
 
 # Julien
+I found some examples on the Web that helped me a lot to understand how classes interact in MVVM pattern. I think at some point the intertwining of view and model in this pattern kind of confused me, and I realized too late a part of my code was related to Emilien’s work.
+
+Next time I will communicate better with him and organize more cleverly our work to avoid this kind of situation.
+
 
 # Mathias (Scrum master)
 
