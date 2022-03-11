@@ -32,6 +32,10 @@ As our tasks were strongly related to each other, Alex and I had to at some poin
 Nevertheless, the communication was good, the meetings were productive and well organized. 
 
 # Souleyman
+I have gotten a little bit familiar with how Firebase works.
+I set it up on the project, and made some rough scripts to help us for later. I now know how to read and write from the database, and I already managed to retrieve all courses of EPFL and populate the database with the use of one of the scripts. I also got to learn about a couple of features like batching writes, ordering reads etc.
+
+Now that the database is set up, I plan on participating more to the actual app code for the next sprint, while also refactoring and adding more stuff in the utils folder for me and the team.
 
 # Overall team
 
