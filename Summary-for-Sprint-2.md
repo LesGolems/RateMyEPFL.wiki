@@ -18,8 +18,11 @@ I found some examples on the Web that helped me a lot to understand how classes 
 
 Next time we will organize more cleverly our tasks to avoid this kind of situation.
 
-
 # Mathias (Scrum master)
+
+I worked on implementing authentication for our app. I started by looking at Tequila, but it ended up being a wrong choice. So we decided to use Google Sign in. Implementing this was not too hard, but I had to totally refactor my code to use interface to facilitae testing. 
+
+I also spent a lot of time reading documentation to learn how to use Hilt for dependency injection.
 
 # Nicolas
 This sprint I had to create and design two activities for displaying the courses and the reviews of them.
