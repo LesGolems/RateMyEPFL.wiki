@@ -16,7 +16,7 @@ I feel like the job separation between us was not so clever which led to some pr
 # Julien
 I found some examples on the Web that helped me a lot to understand how classes interact in the MVVM pattern, though at some point I realized my work overlapped a little bit with Emilien's work.
 
-Next time we will organize more cleverly our work to avoid this kind of situation.
+Next time we will organize more cleverly our tasks to avoid this kind of situation.
 
 
 # Mathias (Scrum master)
