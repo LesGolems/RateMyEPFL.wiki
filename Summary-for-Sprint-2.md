@@ -34,6 +34,7 @@ Nevertheless, the communication was good, the meetings were productive and well 
 # Souleyman
 I have gotten a little bit familiar with how Firebase works.
 I set it up on the project, and made some rough scripts to help us for later. I now know how to read and write from the database, and I already managed to retrieve all courses of EPFL and populate the database with the use of one of the scripts. I also got to learn about a couple of features like batching writes, ordering reads etc.
+The meetings were nice and useful, but a lot of time was spent on bugfixes near the end of each meeting which made them drag for a bit, we shouldn't take as much time for next meetings, in my opinion. But this was the first week of actual work so it was needed.
 
 Now that the database is set up, I plan on participating more to the actual app code for the next sprint, while also refactoring and adding more stuff in the utils folder for me and the team.
 
