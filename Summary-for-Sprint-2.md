@@ -8,6 +8,11 @@ Our team interaction was good, and I think we were well-organized. Meetings were
 
 # Emilien
 
+I spent a lot of time reading documentation on Android App structuring, MVVM model and Hilt injection. It was really a pain to work with the emulator which is slow and crashes often for unknown reasons, and trying to make plugins work with the gradle build.
+
+I feel like the job separation between us was not so clever which led to some problems in my work. This is something that I would like us to improve for the next sprint.
+
+
 # Julien
 
 # Mathias (Scrum master)
