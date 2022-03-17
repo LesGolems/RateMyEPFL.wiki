@@ -19,7 +19,9 @@ I made the items fully serializable, and fully testable, as some tests were prev
 There is still a lot to do refactoring-wise but it's starting to take a good shape.
 
 On the database side, I wrote a new script to retrieve all rooms of EPFL from an online interactive map. 
-It's still a very poorly optimized script because I don't know hot to effectively make use of multithreading with Python; and I spent a lot of time learning about the selenium library as I needed to use a browser driver to load javascript and retrieve the data. The database rooms collection is populated now.
+It's still a very poorly optimized script because I don't know hot to effectively make use of multithreading with Python; and I spent a lot of time learning about the selenium library as I needed to use a browser driver to load javascript and retrieve the data. 
+
+The database rooms collection is populated now.
 Because of that, it took me more time than expected.
 I also refactored and fixed small bugs in other utility scripts.
 
