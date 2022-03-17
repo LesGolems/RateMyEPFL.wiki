@@ -13,7 +13,8 @@ Then I implemented a Splash Screen for the app. The functionnality was pretty fa
 # Nicolas
 
 # Souleyman
-This week I first refactored a bit the models, because many classes are functionally the same, but had different names and methods, and the overall architecture was a bit messy, I made sure not to break compatibility with the already existing code, while also pulling up common parameters.
+This week I first refactored a bit the models, because many classes are functionally the same, but had different names and methods, and the overall architecture was a bit messy. 
+I made sure not to break compatibility with the already existing code, while also pulling up common parameters and making the data classes compatible with the database layout.
 I made the items fully serializable, and fully testable, as some tests were previously missing.
 There is still a lot to do refactoring-wise but it's starting to take a good shape.
 
