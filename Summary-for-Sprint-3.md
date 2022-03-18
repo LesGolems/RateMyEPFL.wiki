@@ -33,5 +33,5 @@ I also refactored and fixed small bugs in other utility scripts.
 
 # Overall team
 
-Our communication and teamwork are still on point. We had three meetings, and it helps through the development. However, we really need to reach a point where we can develop independent code. We needed to resolve many conflicts and we spent too much time doing it.
+Our communication and teamwork are still on point. We had three meetings, and it helps through the development. However, we really need to reach a point where we can develop independent code. We needed to resolve many conflicts and we spent too much time doing it. For the next sprint, we will focus on the independence of tasks to gain efficiency.
 
