@@ -1,7 +1,7 @@
 # Alexandre (Scrum master)
 
 
-I think that the week was pretty good. Since I worked on view models last week, I could really focus on what to do and not how to do it. 
+I think that the week was pretty good. Since I worked on view models last week, I could focus on what to do and not how to do it. 
 
 However, I needed to learn more about UI to implement some non-trivial UI features. The rating bar and the floating button were way longer than I thought to implement.
 
@@ -32,4 +32,6 @@ The database rooms collection is populated now.
 I also refactored and fixed small bugs in other utility scripts.
 
 # Overall team
+
+Our communication and teamwork are still on point. We had three meetings, and it helps through the development. However, we really need to reach a point where we can develop independent code. We needed to resolve many conflicts and we spent too much time doing it.
 
