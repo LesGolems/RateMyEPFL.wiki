@@ -23,10 +23,12 @@ I first refactored our auth package after the TAs gave feedback. The API I coded
 Then I implemented a Splash Screen for the app. The functionnality was pretty fast to code, but I spent time on trying to make the screen look cleaner (i.e adding a logo, cool buttons)
 
 # Nicolas
+During the week, I had to first implement two repositories for CourseReview and ClassroomReview. My work was strongly related to Emilien's one, thus we helped each other when one of us was stuck. I had to read much documentation about how to interact to the database and how to manage it asynchronously. I tried first to send Json object to it but it didn't work and made me lose much time, so I finally chose to create HashMap of classes my self which firebase can handle perfectly. 
+Then I had to substitute the fake databases with the new repositories and to convert different Lists into LiveData.
+I am really happy of the work we did during the week, it is way cleaner and better structured.
 
 # Souleyman
-This week I first refactored the models, because many classes are functionally the same, but had different names and methods, and the overall architecture was a bit messy. I couldn't fully refactor because new merges kept adding more to it all, we discussed with Mathias and Julien to fix that next week.
-
+This week I first refactored the models, because many classes are functionally the same, but had different names and methods, and the overall architecture was a bit messy. 
 I made sure not to break compatibility with the already existing code, while also pulling up common parameters and making the data classes compatible with the database layout.
 I made the items fully serializable, and fully testable, as some tests were previously missing.
 There is still a lot to do refactoring-wise but it's starting to take a good shape.
