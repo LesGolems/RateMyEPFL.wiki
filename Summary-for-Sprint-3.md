@@ -13,7 +13,8 @@ This week I implemented the Classroom and Courses Repositories. This involved re
 
 # Julien
 This week I added a small options menu on top of the list of courses and classrooms that filters and sorts the list displayed. It required modifying the Adapters and the layouts a bit by adding filters. The work from last week really helped to understand how the links between views and adapters, so I read less documentation and it took me less time to implement this feature.
-However I lost time trying to create the filters to the ListView of courses but the display did not match the filtering results, so I refactored it into a RecyclerView like for classrooms.
+
+However I lost time trying to create the filters to the ListView of courses but the display did not match the filtering results, so I refactored it into a RecyclerView like for classrooms. This way the UI of the two lists is now uniformed.
 
 # Mathias 
 
