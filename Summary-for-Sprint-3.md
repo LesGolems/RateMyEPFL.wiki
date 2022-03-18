@@ -1,5 +1,12 @@
 # Alexandre (Scrum master)
 
+
+I think that the week was pretty good. Since I worked on view models last week, I could really focus on what to do and not how to do it. 
+
+However, I needed to learn more about UI to implement some non-trivial UI features. The rating bar and the floating button were way longer than I thought to implement.
+
+Again, since we dealt with our uncompleted work, it created nasty dependencies between each other tasks. We needed to write code for our parts to work, but with the only purpose to be deleted later (e.g., we were waiting for someone else code).
+
 # Emilien
 
 # Julien
