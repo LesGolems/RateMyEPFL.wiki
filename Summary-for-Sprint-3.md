@@ -9,6 +9,8 @@ Again, since we dealt with our uncompleted work, it created nasty dependencies b
 
 # Emilien
 
+This week I implemented the Classroom and Courses Repositories. This involved reading a lot documentation on both Firebase and Kotlin asynchronicity. I am happy with my work but I spent too much time trying to implement the most "complex" way with maximum functionality when a simpler and clean solution ended doing the same job.
+
 # Julien
 
 # Mathias 
