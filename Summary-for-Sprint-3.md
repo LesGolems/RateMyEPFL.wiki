@@ -12,7 +12,7 @@ Again, since we dealt with our uncompleted work, it created nasty dependencies b
 This week I implemented the Classroom and Courses Repositories. This involved reading a lot documentation on both Firebase and Kotlin asynchronicity. I am happy with my work but I spent too much time trying to implement the most "complex" way with maximum functionality when a simpler and clean solution ended doing the same job.
 
 # Julien
-This week I added a small options menu on top of the list of courses and classrooms that filters and sorts the list displayed. It required modifying the Adapters and the layouts a bit by adding filters. The work from last week really helped to understand how the links between views and adapters, so I read less documentation and it took me less time to implement this feature.
+This week I added a small options menu on top of the list of courses and classrooms that filters and sorts the list displayed. It required modifying the Adapters and the layouts a bit by adding filters. The work from last week really helped to understand how the views and adapters are linked, so I read less documentation and it took me less time to implement this feature.
 
 However I lost time trying to create the filters to the ListView of courses but the display did not match the filtering results, so I refactored it into a RecyclerView like for classrooms. This way the UI of the two lists is now uniformed.
 
