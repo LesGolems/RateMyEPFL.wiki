@@ -4,6 +4,10 @@
 
 # Julien
 
+I first fixed the problem of the list of reviews not refreshing automatically and added a swiping refresh. Then I wrote some tests that were missing and that were lowering the coverage. It took me a while to understand how to click hidden items on the overflow options menu and type queries on the search bar.
+Finally I tried to reduce as much as possible the number of duplicated blocks in the classes by adding super-classes and utility methods with genericity.
+
+
 # Mathias 
 
 I spent the whole week refactoring some parts of the code. I started by unifying all reviews (courses and classrooms) in one global review. Then I merged the adapters for classrooms and courses into a Reviewable Adapter. Finally I also unified all the UI that was different : review lists and review creation. All this refactoring really simplified our codebase and solved several CodeClimate issues.
