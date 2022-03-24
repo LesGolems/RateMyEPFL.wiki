@@ -1,5 +1,3 @@
-# Summary for sprint 4
-
 # Alexandre (Scrum master)
 
 # Emilien
