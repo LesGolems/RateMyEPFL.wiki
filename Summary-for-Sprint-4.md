@@ -6,8 +6,8 @@
 
 # Mathias 
 
-# Souleyman (Scrum master)
-
 # Nicolas
+
+# Souleyman (Scrum master)
 
 # Overall team
