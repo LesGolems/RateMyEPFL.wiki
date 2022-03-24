@@ -1,10 +1,12 @@
-# Alexandre (Scrum master)
+# Alexandre 
 
 # Emilien
 
 # Julien
 
 # Mathias 
+
+# Souleyman (Scrum master)
 
 # Nicolas
 
