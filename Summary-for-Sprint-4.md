@@ -22,4 +22,6 @@ I worked on the implementation of user functionalities, first starting with user
 I'm also currently working on the database to make sure we have enough courses and classes without going overboard like the previous times, as well as setting it up correctly because it is still in trial mode.
 However I've been facing many bugs / issues with jacoco and whatnot that slowed me down a lot. 
 
+The UI should be useable by Sunday, and by the end of next week I will try to integrate profiles with reviews, so that the author of the review have their names displayed, as well as their profile picture.
+
 # Overall team
