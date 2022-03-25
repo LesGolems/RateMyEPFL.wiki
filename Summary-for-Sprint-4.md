@@ -27,6 +27,13 @@ I also spent some time cleaning Android Lint issues, to make our code cleaner.
 
 # Nicolas
 
+During the sprint, I integrated a map in the app. I read a lot of documentation about Google Maps API to understand how to integrate it and how to custom it. For now, it shows the location of the user if the permission to access it has been granted and the map type can be changed through a menu. 
+I also needed to read some documentation about the permission access. 
+
+Then, I merged this code to our app which UI has changed a lot, which took me some time. I tried to write tests for the map activity but it seems that the CI can't be connected to Internet and thus cannot load the map.
+
+I spent more time on reviews this week. The communication of the team was great again, we tried to interact more on GitHub through reviews or comments. 
+
 # Souleyman (Scrum master)
 
 I worked on the implementation of user functionalities, first starting with user models and repositories, and then I went on to work on profile activities that would allow a user to modify their profile picture or username.
