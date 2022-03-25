@@ -1,5 +1,9 @@
 # Alexandre 
 
+I focused on the navigation part of the application, which gives a better user experience. My main trouble was to refactor activities into fragments, and my task was way bigger than I expected. I also realized later that I could use a Navigation Graph (not so easy at first sight), and I will implement it during the next sprint.
+I feel that my week ended well despite my load of work. I started my PR earlier than usual (on Wednesday). It allowed me to anticipate some code climate issues and team remarks.
+My main issue was to test Hilt inject fragments (that are not supported by any library). I think that the function I provide will be useful for my team for any tests they will write for fragments!
+
 # Emilien
 
 # Julien
