@@ -28,8 +28,16 @@ I also spent some time cleaning Android Lint issues, to make our code cleaner.
 
 I worked on the implementation of user functionalities, first starting with user models and repositories, and then I went on to work on profile activities that would allow a user to modify their profile picture or username.
 I'm also currently working on the database to make sure we have enough courses and classes without going overboard like the previous times, as well as setting it up correctly because it is still in trial mode.
-However I've been facing many bugs / issues with jacoco and whatnot that slowed me down a lot. 
+However I've been facing many bugs / issues with jacoco and whatnot that slowed me down at first.
 
-The UI should be useable by Sunday, and by the end of next week I will try to integrate profiles with reviews, so that the author of the review have their names displayed, as well as their profile picture.
+The UI should be useable by Sunday, and by the end of next week I will try to integrate profiles with reviews, so that the authors of the review have their names displayed, as well as their profile picture.
+
+As a scrum master I decided to try a 1 meeting week only, and make it more effective for everyone by spending less time talking about bug fixing and organizing the meeting in a simpler way.
 
 # Overall team
+
+Like the other weeks, the communication was good and everyone worked on their part without much trouble. We only needed to meet once and it was a quick but effective meeting where the communication was clear and concise, it was probably the shortest meeting we've ever had and it's the most productive we've been since so we should keep it that way.
+We made sure that everyone had all their relevant information before leaving, since we have a habit of bug fixing merges during meeting, the meeting was organized in a way that allowed people who weren't involved in the problem solving anymore to leave gradually.
+The firebase issue is also fixed for now and we're exploring ways to create better UI and add features that use sensors.
+
+Code-wise, there was a lot of refactoring done, everyone expressed themselves on the issues they had with the codebase and planned a better structure, and thanks to that and the refactoring done by Mathias and Julien, the maintainability and coverage are back to decent levels.
