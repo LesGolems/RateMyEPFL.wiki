@@ -12,8 +12,11 @@ This week, I added the possibility to review restaurants to our app. Thanks to s
 
 # Julien
 
-I first fixed the problem of the list of reviews not refreshing automatically and added a swiping refresh. Then I wrote some tests that were missing and that were lowering the coverage. It took me a while to understand how to click hidden items on the overflow options menu and type queries on the search bar, as well as using the fake repositories to pass results from one Activity to the other.
-Finally I tried to reduce as much as possible the number of duplicated blocks in the classes by adding super-classes and utility methods with genericity. Thanks to the refactoring done this week-end and the time spent on reviewing these pull requests, it had much less overhead than expected.
+I first fixed the problem of the list of reviews not refreshing automatically and added a swiping refresh. 
+
+Then I wrote some tests that were missing and that were lowering the coverage. It took me a while to understand how to click hidden items on the overflow options menu and type queries on the search bar, as well as using the fake repositories to pass results from one Activity to the other.
+
+Finally I tried to reduce as much as possible the number of duplicated blocks in the classes by adding super-classes and utility methods with genericity. Thanks to the refactoring done this week-end and the time spent on reviewing these pull requests, it had less overhead than expected.
 
 
 # Mathias 
