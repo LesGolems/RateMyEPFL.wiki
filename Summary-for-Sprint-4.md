@@ -8,6 +8,8 @@ My main issue was to test Hilt inject fragments (that are not supported by any l
 
 # Emilien
 
+This week, I added the possibility to review restaurants to our app. Thanks to some good refactoring done by our team, this went quite smoothly. My aim this week was to spend not so much time on coding and reading doc but on doing code reviews, which I did much more seriously this time. This helped me get a better understanding of our code and made sure that it was correct. 
+
 # Julien
 
 I first fixed the problem of the list of reviews not refreshing automatically and added a swiping refresh. Then I wrote some tests that were missing and that were lowering the coverage. It took me a while to understand how to click hidden items on the overflow options menu and type queries on the search bar.
