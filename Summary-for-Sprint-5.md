@@ -1,7 +1,9 @@
 # Alexandre 
 
 During the first week, I started by refactoring the repositories and adding builders to the items. I think I needed a clean code to work on, and code climate guided us in the wrong way for our initial refactoring.  
+
 I then worked on the app navigation again and integrated the previous activities inside fragments. The main problem I encountered was with the floating context menu. For some obscure reasons, it does not work together with a ViewPager. I did not finish the replacement yet, and I will focus on it as early as possible next week. It could be great if we manage to complete a whole global feature so that we can focus on what's remaining and not build a puzzle.
+
 I managed to create clean tests that will be easy to refactor and manipulate (in case of). I had to complete my work earlier than usual due to midterms, so I condensate my work at the end of the first week. I think we all managed to write cleaner tests and documentation. 
 The first time in a two weeks sprint makes us more productive. We don't have to rush code reviews and pull requests during the three last days of the sprint, and it removes some unnecessary workload. 
 
