@@ -12,6 +12,11 @@ The first time in a two weeks sprint makes us more productive. We don't have to 
 For this sprint I implemented occupancy recordings for restaurants in a transactional manner. This involved learning how to use gps sensors, android permissions and firebase transactions. This was very interesting and also ensured that I stayed in good health by making me walk around campus to check that occupancies were updated as expected in the correct locations. 
 
 # Julien (Scrum master)
+During the first week I implemented a grid layout that displays images of a classroom. I spent more time than expected finding correct constraints so as to display the images correctly, because they were too big or badly cropped. Then I had to read some documentation on how to add finger gestures detection and how to create them in the tests.
+
+The second week I attached to each review the list of users that liked and the list of users that disliked. I have struggled to find how to correctly pass and update the information through the Adapter/Fragment/ViewModel/Repository/Firebase, and it will still need improvements and a little refactoring in the next weeks. This was not however hard to test thanks to the tests which were previously written for other Fragments.
+
+Finally I also refactored the code of the reviews, both on the model side and the repository side.
 
 # Mathias 
 
