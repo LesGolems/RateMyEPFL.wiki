@@ -24,6 +24,6 @@ However I spent the majority of my time reading documentation because it was the
 I also at first tried to extensively test the viewmodel separately which made me lose much time due to a problem with coroutines, I was advised by the rest of the group to do just like them and test the viewmodel through activities and using Hilt.
 Overall this is why my first task took much longer than I thought it would, but at the same time I learned a lot and all this time was spent learning, which will help me for the future sprints.
 
-Finally I also worked on the UI.
+Finally I also worked on the UI, and I also completed my second week tasks faster than expected, mostly due to my 1st week's work.
 
 # Overall team
