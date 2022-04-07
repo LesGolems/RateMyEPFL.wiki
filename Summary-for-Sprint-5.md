@@ -17,7 +17,10 @@ For the second week, I implemented the overall grade calculation for reviewable 
 # Souleyman
 
 During this sprint, I set-up a media repository as well as the storage for pictures and images on firebase which we didn't have before.
-I made a user profile and some modifications to the database to handle users and their username, email addresses and profile pictures, we can extend these later. However I spent the majority of my time reading documentation because it was the first time I used many tools: Hilt, Kotlin coroutines / suspend functions, Dispatchers etc, which made my first week task much longer than I initially thought it would be because I didn't take into account the learning process. 
+I made a user profile and some modifications to the database to handle users and their username, email addresses and profile pictures, we can extend these later. 
+
+However I spent the majority of my time reading documentation because it was the first time I used many tools: Hilt, Kotlin coroutines / suspend functions, Dispatchers, MediaStore and Bitmaps for pictures etc, which made my first week task much longer than I initially thought it would be because I didn't take into account the learning process. 
+
 I also at first tried to extensively test the viewmodel separately which made me lose much time due to a problem with coroutines, I was advised by the rest of the group to do just like them and test the viewmodel through activities and using Hilt.
 Overall this is why my first task took much longer than I thought it would, but at the same time I learned a lot and all this time was spent learning, which will help me for the future sprints.
 
