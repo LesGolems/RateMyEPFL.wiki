@@ -34,6 +34,6 @@ Overall this is why my first task took much longer than I thought it would, but 
 Finally I also worked on the UI, and I also completed my second week tasks faster than expected, mostly due to my 1st week's work.
 
 # Overall team
-This first two-weeks sprint went overall great, the teamwork goes more fluid sprint after sprint. Everybody took this new organization seriously and worked on their tasks regularly without taking the first week off. 
+This first two-weeks sprint went overall great, the teamwork goes more fluid sprint after sprint. Everybody took this new organization seriously and worked on their tasks regularly without taking the first week off.
 
 From the implementation point of view, we decided to focus more on adding features and take less time thinking about having a perfect code at each sprint. In the next sprints we will try to less rack our brains trying to have a perfect refactor or to change the way data is retrieved or stored in the database, because it does not change the behavior of the application.
