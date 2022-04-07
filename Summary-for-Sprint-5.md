@@ -2,6 +2,8 @@
 
 # Emilien
 
+For this sprint I implemented occupancy recordings for restaurants in a transactional manner. This involved learning how to use gps sensors, android permissions and firebase transactions. This was very interesting and also ensured that I stayed in good health by making me walk around campus to check that occupancies were updated as expected in the correct locations. 
+
 # Julien (Scrum master)
 
 # Mathias 
