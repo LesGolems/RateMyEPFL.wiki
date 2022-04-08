@@ -26,6 +26,16 @@ For the second week, I implemented the overall grade calculation for reviewable 
 
 # Nicolas
 
+At first, I planned to work one week on displaying the restaurants on the map and one week on introducing Event in our code. Nevertheless, it turned out that working on the map was way more time-consumming than I thought. 
+This was the case for several reasons: I had to read a lot of sneaky documentation about sliding-up panels to do it nicely and to have a cool feature to use. Many small modifications on the behavior of the pannel were hard to find. 
+Moreover, I had to refactor the activity into a fragment so it can integrated to the MainActivity and we can get rid of the button that was leading to the map. 
+Lastly, I had to write tests for this fragment. This was also a hard job and with the help of Mathias, we managed to reach a good coverage on a fragment that is really hard to test.
+
+I also spent much time on reviews and on making tests working on the CI (which, by the way, was very slow).
+Hence, I decided to move the work on Events for the next sprint, so I can focus only that and make a cool feature (and it is also related to the map which I know quite well now).
+
+Otherwise, I prefer the two-week sprint to the one-week one, I have less pressure and I have more freedom for scheduling my work over the week. This also allowed me to integrate a cool UI for the restaurants on the map, which was impossible to do in only one week time. 
+
 # Souleyman
 
 During this sprint, I set-up a media repository as well as the storage for pictures and images on firebase which we didn't have before.
