@@ -3,6 +3,10 @@
 # Emilien
 
 # Julien
+For the first week I removed some check warnings that were indicated by the CI, then I linked the list of photos for each room to the Firebase Storage. 
+
+For the second week I added the functionality that users can upload photos of rooms from their gallery or their camera. The first use case was less difficult to implement since it was already used in the previous Sprint for the user profile picture.
+However I spent a lot of time on the second case finding a correct way to use the phone camera and retrieve the image file from it. I first used the CameraX library but then I found a simpler but deprecated version that uses intents.
 
 # Mathias 
 
