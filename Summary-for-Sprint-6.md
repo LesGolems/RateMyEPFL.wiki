@@ -23,6 +23,8 @@ The first week I didn't manage to do much.
 I implemented the anonymous option and the association of users to their reviews so that their profile is displayed next to their reviews, as well as their pictures, and a blank picture if they decide to be anonymous.
 
 However, while all tests pass perfectly on my machine, the CI keeps failing tests, I have issues with views or whatever, it can't click on it, but I made sure nothing hides it in the first place, I removed the exceptions and snackbar, I make sure to close the keyboard after writing, so there really should be nothing hiding the buttons I implemented. 
-I don't understand, and I can't even replicate the bugs on my end since the tests that fail on the CI work on my machine. So I am unable to merge for now and I don't want to spend more time on this due to upcoming midterms.
+I don't understand, and I can't even replicate the bugs on my end since the tests that fail on the CI work on my machine, I'm thinking of getting onto another tasks so that I can at least merge something by the end of the sprint.
+
+So I am unable to advance my current work for now and I don't want to spend more time on this due to upcoming midterms.
 
 # Overall team
