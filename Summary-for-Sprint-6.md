@@ -1,11 +1,5 @@
 # Alexandre 
 
-I'm currently working on a smooth display for displayed lists. To do so, I mainly focused on the repository this week. I needed to add features to load data efficiently (i.e., take the Firebase quotas into account). I managed it through caching and query limitations. We should be able to add the whole list of items by the end of the sprint. I made intensive use of Decorator and delegation to provide an easy-to-use API. 
-
-The Firebase Query API is difficult to use (and understand), and I struggled with it.  I tried to provide a cleaner API for our project goals. I hope it will help my teammates. 
-
-During the next week, I will finish the test for the brand new repositories, and I'll start the filters for the lists.
- 
 # Emilien
 During the first week, I added a visual occupancy metric which shows up on each restaurant. I am also currently working on adding a timetable to users which I will finish during the second week. This is one of those heavier sprints for me but fortunately I had the holidays which adds some extra time.
 
@@ -43,3 +37,9 @@ I don't understand, and I can't even replicate the bugs on my end since the test
 So I am unable to advance my current work for now and I don't want to spend more time on this due to upcoming midterms.
 
 # Overall team
+
+This is the second two-week sprint and it still goes great. We don't have any problem with merging anymore. The only problem is regarding tests that sometimes pass on our machine but not on the CI, but we manage to fix that everytime. We are all more autonomous and as we don't have problems with merging anymore, we do not need to meet with the entire team to fix the merge as we had to do in the past. However, when someone struggles to understand the code written by another team member, we also meet but in smaller groups (2 or 3 members).
+
+Regarding the full-team meetings, we had one for checking that the first week went well for everyone. By the time I write this, we will have two other meetings, one by Wednesday to summarize what we have done so far, and another one on Thursday to plan the next sprint.
+
+From the implementation point of view, we improved very much the code coverage and we had new cool features that use more the sensors (mainly the camera).
