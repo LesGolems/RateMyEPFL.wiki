@@ -38,7 +38,8 @@ So I am unable to advance my current work for now and I don't want to spend more
 
 # Overall team
 
-This is the second two-week sprint and it still goes great. We don't have any problem with merging anymore. The only problems we can encounter are regarding tests that sometimes pass on our machine but not on the CI, but we manage to fix that everytime. We are all more autonomous and as we don't have problems with merging anymore, we do not need to meet with the entire team to fix the merge as we had to do in the past. However, when someone struggles to understand the code written by another team member, we also meet but in smaller groups (2 or 3 members).
+This is the second two-week sprint and it still goes great. We don't have any problem with merging anymore. The only problems we can encounter are regarding tests that sometimes pass on our machine but not on the CI, but we manage to fix that everytime. 
+We are all even more autonomous, and as we don't have problems with merging anymore, we do not need to have extra meetings with the entire team to fix merge issues as we had to do in the past. However, when someone struggles to understand the code written by another team member, we also meet but in smaller groups (2 or 3 members).
 
 Regarding the full-team meetings, we had one for checking that the first week went well for everyone. By the time I write this, we will have two other meetings, one by Wednesday to summarize what we have done so far, and another one on Thursday to plan the next sprint.
 
