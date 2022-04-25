@@ -43,4 +43,4 @@ We are all even more autonomous, and as we don't have problems with merging anym
 
 Regarding the full-team meetings, we had one for checking that the first week went well for everyone. By the time I write this, we will have two other meetings, one by Wednesday to summarize what we have done so far, and another one on Thursday to plan the next sprint.
 
-From the implementation point of view, we improved very much the code coverage and we had new cool features that use more the sensors (mainly the camera).
+From the implementation point of view, we improved very much the code coverage and we had new cool features that make a better use of the sensors (mainly the camera).
