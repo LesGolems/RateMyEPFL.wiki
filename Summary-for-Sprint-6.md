@@ -23,6 +23,10 @@ With all these new tests, we have 94% of coverage.
 
 # Nicolas (Scrum Master)
 
+For the first week I added base code for events. This consists in a repository for events, a class representing an event and a refactoring of map items to display the events on the map along with the restaurants. I added an interface Displayable that is implemented by items that can be shown on the map (events and restaurants for now). Thanks to this addition, I could display events on the map. I also wrote tests for all that which slightly increased the overall coverage (+0.4% I believe). 
+
+For the second week I am working on the UI of the Event fragment. This fragment should display a list of events in a different way than for the courses, classrooms and restaurants. Through this fragment, an authentificated user will be able to participate in an event if not full yet. Reviews of the events will also be accessible through this fragment and on the map by clicking on event markers.
+
 # Souleyman
 The first week I didn't manage to do much.
 I implemented the anonymous option and the association of users to their reviews so that their profile is displayed next to their reviews, as well as their pictures, and a blank picture if they decide to be anonymous.
