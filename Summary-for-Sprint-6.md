@@ -1,9 +1,10 @@
 # Alexandre 
 
 I'm currently working on a smooth display for displayed lists. To do so, I mainly focused on the repository this week. I needed to add features to load data efficiently (i.e., take the Firebase quotas into account). I managed it through caching and query limitations. We should be able to add the whole list of items by the end of the sprint. I made intensive use of Decorator and delegation to provide an easy-to-use API. 
-	The Firebase Query API is difficult to use (and understand), and I struggled with it.  I tried to provide a cleaner API for our project goals. I hope it will help my teammates. 
 
-	During the next week, I will finish the test for the brand new repositories, and I'll start the filters for the lists.
+The Firebase Query API is difficult to use (and understand), and I struggled with it.  I tried to provide a cleaner API for our project goals. I hope it will help my teammates. 
+
+During the next week, I will finish the test for the brand new repositories, and I'll start the filters for the lists.
  
 # Emilien
 During the first week, I added a visual occupancy metric which shows up on each restaurant. I am also currently working on adding a timetable to users which I will finish during the second week. This is one of those heavier sprints for me but fortunately I had the holidays which adds some extra time.
