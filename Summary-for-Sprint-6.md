@@ -1,6 +1,7 @@
 # Alexandre 
 
 # Emilien
+During the first week, I added a visual occupancy metric which shows up on each restaurant. I am also currently working on adding a timetable to users which I will finish during the second week. This is one of those heavier sprints for me but fortunately I had the holidays which adds some extra time.
 
 # Julien
 For the first week I removed some check warnings that were indicated by the CI, then I linked the list of photos for each room to the Firebase Storage. 
