@@ -15,6 +15,8 @@ For the first week I removed some check warnings that were indicated by the CI, 
 For the second week I added the functionality that users can upload photos of rooms from their gallery or their camera. The first use case was less difficult to implement since it was already used in the previous Sprint for the user profile picture.
 However I spent a lot of time on the second case finding a correct way to use the phone camera and retrieve the image file from it. I first used the CameraX library but then I found a simpler but deprecated version that uses intents.
 
+I encoutered a difficulty when testing this app on a real phone, indeed the photos taken were too big (around 50 MB) whereas the limit we had put was 1 MB. I first tried to adapt the tests with new big images but they were incurring too much timeouts, so we decided collectively to remove the size limit on upload and deleting these few tests. 
+
 # Mathias 
 
 For the first week, I starting by learning how to use Firebase emulators for Firestore, by reading documentation, then I modified the CI script to make it use the emulators. With the CI using the emulators, repositories tests became possible. So I spent the rest of the week writing tests for all of our repositories classes, which increased the coverage to 89%. 
