@@ -1,10 +1,13 @@
 # Alexandre 
 
-I'm currently working on a smooth display for displayed lists. To do so, I mainly focused on the repository this week. I needed to add features to load data efficiently (i.e., take the Firebase quotas into account). I managed it through caching and query limitations. We should be able to add the whole list of items by the end of the sprint. I made intensive use of Decorator and delegation to provide an easy-to-use API. 
+I'm currently working on a smooth display for displayed lists. To do so, I mainly focused on the repository this week. I needed to add features to load data efficiently (i.e., take the Firebase quotas into account). I managed it through caching and query limitations. We should be able to add the whole list of items by the end of the sprint. I made intensive use of Decorator and delegation to provide an easy-to-use API.
+ 
+	The Firebase Query API is difficult to use (and to understand), and I struggled with it.  I tried to provide a cleaner API for our project goals. I hope it will help my teammates. 
 
-The Firebase Query API is difficult to use (and understand), and I struggled with it.  I tried to provide a cleaner API for our project goals. I hope it will help my teammates. 
+	I made several design choices that took me more time than expected. In particular, our previous API was leaky, i.e., it allowed the user to manipulate whatever he wanted inside the collection. The use of inheritance with our first refactor was inconvenient. It forces the subclasses to implement undesired methods. To circumvent this problem, I used a "has a" relationship instead, which allows me to expose a unique API for each repository. Kotlin delegation appears to be useful in this case.
 
-During the next week, I will finish the test for the brand new repositories, and I'll start the filters for the lists.
+	For logistic reasons, we decided not to merge my PR this week. As it brings many modifications to the repository (but still preserves the former API for compatibility) and no new features, for now (it prepares the underlying structure for implementing new ones), it was our least merging priority. In particular, it requires changing the format of some entities in the database. Because we finished merging other branches on Thursday, I find it way too risky to deploy those modifications right before our demo. 
+
 
 # Emilien
 During the first week, I added a visual occupancy metric which shows up on each restaurant tab, ranging from clear to busy. I had to customize the style of the rating bar to have it show people instead of stars. During the second week, I added a timetable feature. This took a lot of time and involved understanding ViewPagers and FrameLayouts. This was definitely one of the heavier sprints for me in terms of workload. I've had time to finish the timetable itself and I am very satisfied with the results and I will write the tests and fix some bugs for it during the next sprint.
