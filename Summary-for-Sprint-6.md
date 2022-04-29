@@ -49,6 +49,10 @@ I don't understand, and I can't even replicate the bugs on my end since the test
 
 Edit: Thankfully, today Mathias found a way to fix the bug, I will be able to continue working on the feature, I've also learned a bit about what seems to be common UI errors and various ways to handle them.
 
+For the second week I finished implementing all of my personalized profiles features and started working on refactoring because there are a lot duplicates, but right in the middle of it I had to rethink the design due to Alexandre's changes, so I reverted these on my machine and for now I just added more specific exception handling and working on addreview duplicate code.
+
+I did what the assistants told me to and made more fine grained tasks, this helped me out a lot in the management of my time.
+
 # Overall team
 
 This is the second two-week sprint and it still goes great. We don't have any problem with merging anymore. The only problems we can encounter are regarding tests that sometimes pass on our machine but not on the CI, but we manage to fix that everytime. 
