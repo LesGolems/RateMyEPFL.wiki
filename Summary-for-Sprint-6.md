@@ -7,7 +7,7 @@ The Firebase Query API is difficult to use (and understand), and I struggled wit
 During the next week, I will finish the test for the brand new repositories, and I'll start the filters for the lists.
 
 # Emilien
-During the first week, I added a visual occupancy metric which shows up on each restaurant. I am also currently working on adding a timetable to users which I will finish during the second week. This is one of those heavier sprints for me but fortunately I had the holidays which adds some extra time.
+During the first week, I added a visual occupancy metric which shows up on each restaurant tab, ranging from clear to busy. I had to customize the style of the rating bar to have it show people instead of stars. During the second week, I added a timetable feature. This took a lot of time and involved understanding ViewPagers and FrameLayouts. This was definitely one of the heavier sprints for me in terms of workload. I've had time to finish the timetable itself and I am very satisfied with the results and I will write the tests and fix some bugs for it during the next sprint.
 
 # Julien
 For the first week I removed some check warnings that were indicated by the CI, then I linked the list of photos for each room to the Firebase Storage. 
