@@ -36,7 +36,9 @@ With all these new tests, we have 94% of coverage.
 
 For the first week I added base code for events. This consists in a repository for events, a class representing an event and a refactoring of map items to display the events on the map along with the restaurants. I added an interface Displayable that is implemented by items that can be shown on the map (events and restaurants for now). Thanks to this addition, I could display events on the map. I also wrote tests for all that which slightly increased the overall coverage (+0.4% I believe). 
 
-For the second week I am working on the UI of the Event fragment. This fragment displays a list of events in a different way than for the courses, classrooms and restaurants. Through this fragment, an authentificated user is able to participate in an event if not full yet. Reviews of the events are also accessible through this fragment and on the map by clicking on event markers.
+For the second week I worked on the UI of the Event fragment. This fragment displays a list of events in a different way than for the courses, classrooms and restaurants (it will be even more different in the future). Through this fragment, an authentificated user is able to participate in an event if not full yet (by this time, the user is not really recorded as a participant, because it needed quite a lot of refactoring, but only the participation increases, this will be fixed next sprint). Reviews of the events are also accessible through this fragment and on the map by clicking on event markers.
+The code for events is now quite elaborated, I will just need to introduce the use of Firebase Storage to dislay the pictures from the database (same thing for the restaurants) and add a transaction on a list of participants to record who is attending an event. 
+I wish I could have done that during this sprint but writing writing the base code for event and tests took me more time than I was expecting.
 
 # Souleyman
 The first week I didn't manage to do much.
@@ -52,6 +54,6 @@ Edit: Thankfully, today Mathias found a way to fix the bug, I will be able to co
 This is the second two-week sprint and it still goes great. We don't have any problem with merging anymore. The only problems we can encounter are regarding tests that sometimes pass on our machine but not on the CI, but we manage to fix that everytime. 
 We are all even more autonomous, and as we don't have problems with merging anymore, we do not need to have extra meetings with the entire team to fix merge issues as we had to do in the past. However, when someone struggles to understand the code written by another team member, we also meet but in smaller groups (2 or 3 members).
 
-Regarding the full-team meetings, we had one for checking that the first week went well for everyone. By the time I write this, we will have two other meetings, one by Wednesday to summarize what we have done so far, and another one on Thursday to plan the next sprint.
+Regarding the full-team meetings, we had one for checking that the first week went well for everyone. We had another meeting on the second week to checl that everyone was doing good and to fix potential issues. Finally, we had a third meeting on Thursday to organize the next sprint and assign tasks to each of us.
 
 From the implementation point of view, we improved very much the code coverage and we had new cool features that make a better use of the sensors (mainly the camera).
