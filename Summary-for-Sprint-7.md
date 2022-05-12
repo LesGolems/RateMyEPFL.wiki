@@ -25,5 +25,9 @@ Finally, one of our user stories was to change the grade calculation such that b
 
 # Souleyman
 
+The start of this sprint was rough for me, I tried to do too much all at once. I had to back down for a bit and spend more time reading firebase documentations. I made a lot of nice discoveries for the maintainability of the code, namely a better way to represent our data using annotations provided by firebase, because for now we mostly use serializers and custom methods which make the code very heavy to read because they're very repetitive, whereas my solution makes the code much more concise and clean.
+
+I also worked on the schema for the design of a real time messaging system, and started implementing it. I finished building the models for channels, threads and messages, and I'm currently working on the UI and a contact system, despite a bad sprint start I managed to make a lot of good discoveries with what we can do using firebase, such as using snapshotlisteners for real-time updates of our data, which is also better than how we're currently handling live remote data.
+
 # Overall team
 As per each sprint now, we have great coordination and we are efficient in our meetings. We have reached a point in our application where all the major functionalities are already implemented and we mostly add "fun" features which make our app special. In terms of code coverage, we cover almost all of our code which is very satisfying. Sprints are also much less stressful as we don't have so many merge conflicts and everyone is used to the format and completes his tasks successfully.
