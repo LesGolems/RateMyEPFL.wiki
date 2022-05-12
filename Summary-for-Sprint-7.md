@@ -21,4 +21,4 @@ Finally, one of our user stories was to change the grade calculation such that b
 # Souleyman
 
 # Overall team
-As per each sprint now, we have great coordination and we are efficient in our meetings. We have reached a point in our application where all the major functionalities are already implemented and we mostly add "fun" features which make our app special. 
+As per each sprint now, we have great coordination and we are efficient in our meetings. We have reached a point in our application where all the major functionalities are already implemented and we mostly add "fun" features which make our app special. In terms of code coverage, we cover almost all of our code which is very satisfying. Sprints are also much less stressful as we don't have so many merge conflicts and everyone is used to the format and completes his tasks successfully.
