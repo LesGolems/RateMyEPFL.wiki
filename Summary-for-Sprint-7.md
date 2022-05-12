@@ -7,7 +7,7 @@ During this week, I fixed some bugs, wrote some tests for the timetable, which I
 For the remaining sprint, I would like to improve a little bit more the timetable and change the looks of our app to make it more eye appealing.
 
 # Julien
-During the first week I began by fixing a couple of bugs with the camera. I also factored out the parts of the code that use permissions into utility class and methods, which gives one simplified and more reusable way to write permission requests and results.
+During the first week I began by fixing a couple of bugs with the camera. I also factored out the parts of the code that use permissions into utility class and methods, which gives one simplified and more reusable way to handle permission requests and results.
 
 The second week was more loaded, I implemented the feature to record and measure the noise of a room. The majority of the time spent on this focused on implementing the measure itself, which takes place in a loop until the user stops the recording. I had to put this loop in a new thread to not saturate the main thread and let the user click on the button to stop recording at any time while measuring. 
 The second part of this feature related to the upload and fetch the measure to/from Firebase and display it on the room information. The work of Mathias on the GradeInfo repository greatly helped me because the repository I created relies on the same idea. It also saved me a lot of time for writing the tests.
