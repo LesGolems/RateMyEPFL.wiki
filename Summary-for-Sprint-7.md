@@ -3,7 +3,7 @@
 # Emilien (Scrum Master)
 
 This was a heavier sprint for me. As asked in the previous' week, I decomposed larger tasks into multiple smaller tasks. 
-During this week, I fixed some bugs, wrote some tests for the timetable, which I implemented last week, and made it so an user may add a class to his timetable from our app. All of those tasks were quite different from each other, which was very interesting but also time consuming. 
+During this week, I fixed some bugs, wrote some tests for the timetable, which I implemented last week, and made it so an user may add a class to his timetable from our app. All of those tasks were quite different from each other, which was very interesting but also time consuming. I had to stop after reaching 16 work hours and so I have a few features left for the timetable.
 For the remaining sprint, I would like to improve a little bit more the timetable and change the looks of our app to make it more eye appealing.
 
 # Julien
