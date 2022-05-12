@@ -2,6 +2,10 @@
 
 # Emilien (Scrum Master)
 
+This was a heavier sprint for me. As asked in the previous' week, I decomposed larger tasks into multiple smaller tasks. 
+During this week, I fixed some bugs, wrote some tests for the timetable, which I implemented last week, and made it so an user may add a class to his timetable from our app. All of those tasks were quite different from each other, which was very interesting but also time consuming. 
+For the remaining sprint, I would like to improve a little bit more the timetable and change the looks of our app to make it more eye appealing.
+
 # Julien
 
 # Mathias 
@@ -17,3 +21,4 @@ Finally, one of our user stories was to change the grade calculation such that b
 # Souleyman
 
 # Overall team
+As per each sprint now, we have great coordination and we are efficient in our meetings. We have reached a point in our application where all the major functionalities are already implemented and we mostly add "fun" features which make our app special. 
