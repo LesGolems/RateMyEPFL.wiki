@@ -15,7 +15,7 @@ During the first week I began by fixing a couple of bugs with the camera. I also
 
 The second week was more loaded, I implemented the feature to record and measure the noise of a room. The majority of the time spent on this focused on implementing the measure itself, which takes place in a loop until the user stops the recording. I had to put this loop in a new thread to not saturate the main thread and let the user click on the button to stop recording at any time while measuring. 
 The second part of this feature related to the upload and fetch the measure to/from Firebase and display it on the room information. The work of Mathias on the GradeInfo repository greatly helped me because the repository I created relies on the same idea. It also saved me a lot of time for writing the tests.
-The main problem with my implementation is that it is not very scalable. Every phone has a different microphone system so the amplitudes measured vary a lot. I thus adapted the formula for commuting the decibels to fit to Emilien’s phone.
+The main problem with my implementation is that it is not very scalable. Every phone has a different microphone system so the amplitudes measured vary a lot. I thus adapted the formula for computing the decibels to fit to Emilien’s phone.
 
 # Mathias 
 
