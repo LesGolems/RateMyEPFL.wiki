@@ -1,5 +1,9 @@
 # Alexandre 
 
+During this sprint, I finished my initial task from last week, namely implementing a loading from the database. I did not face any difficulty except for the time it took. In the meantime, I created an offline mode of the app by loading default data when the user opens it. If an Internet connection is available, it will be replaced automatically by the real data. Otherwise, the user can still experiment with our beautiful UI and prepare a review :)
+
+
+
 # Emilien (Scrum Master)
 
 This was a heavier sprint for me. As asked in the previous' week, I decomposed larger tasks into multiple smaller tasks. 
