@@ -27,6 +27,13 @@ Finally, one of our user stories was to change the grade calculation such that b
 
 # Nicolas 
 
+During this sprint, I first made the registration to events working fine. This included saving the ids of the participants and make registration atomic. 
+I had a concurrency problem that I managed to fix by putting the most of the registration logic in the transaction directly.
+Then, I tried to learn how to make animations and logos for our app. It took me quite a long time, but as it was way longer to actually produce it, I decided to postpone this task for the next sprint and focus on the event first.
+
+Thus, I implemented a new activity that allows a connected user to add his own event. I also had to save the id of the creator of an event in case he wants to edit it. So now the creator of an event can edit his event. I really enjoyed working on the UI for this new activity. 
+For the next sprint, I will try to add notifications when an event is created or when an event is modified. 
+
 # Souleyman
 
 The start of this sprint was rough for me, I tried to do too much all at once. I had to back down for a bit and spend more time reading firebase documentations. I made a lot of nice discoveries for the maintainability of the code, namely a better way to represent our data using annotations provided by firebase, because for now we mostly use serializers and custom methods which make the code very heavy to read because they're very repetitive, whereas my solution makes the code much more concise and clean.
