@@ -1,4 +1,4 @@
-# Alexandre (Scrum master)
+# Alexandre (Scrum Master)
 
 # Emilien
 
