@@ -12,7 +12,7 @@ Then I spent a lot of time working on Timetable, I fixed some navigation bugs an
 
 After discussing with the team, we decided that the navigation for the review part of the app should be tabs instead of a bottom navigation, I was responsible to refactor that part. It took me more time that I predicted as I faced several annoying bugs when testing.
 
-To end the week, I worked on improving the audio record UI and finally helped Julien for some tests in his branch.
+To end the sprint, I worked on improving the audio record UI and finally helped Julien for some tests in his branch.
 
 # Nicolas
 
