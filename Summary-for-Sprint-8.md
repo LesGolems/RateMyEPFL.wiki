@@ -17,5 +17,10 @@ To end the sprint, I worked on improving the audio record UI and finally helped 
 # Nicolas
 
 # Souleyman
+This sprint I kept working on the chat feature, but due to other deadlines in my schedule, I struggled to go at the pace of the rest of the group so I couldn't merge and spent half of my time trying to resolve conflict as the main branch kept getting updated before I could merge.
+
+I finished the UI and I am also finalizing the chat feature, however I am unable to merge my first UI changes due to aforementioned conflicts, which I don't understand as they're not related to my work or any of the files I added.
+
+Other than that the sprint went relatively smoothly, I simply wasn't as available as other sprints due to my classes workload getting heavy.
 
 # Overall team
