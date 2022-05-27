@@ -28,6 +28,10 @@ To end the sprint, I worked on improving the audio record UI and finally helped 
 
 # Nicolas
 
+For this last sprint, I took the role of a UI designer. I wanted so bad to make the app beautiful because we had great feature but a bad exposure of them. Hence, for the first week I focused of the review parts. I changed the layout of all info fragments (Course, Classroom, Restaurant and Event), which took me quite a long time, and I also changed the looking of the reviews list.
+For the second week, I finished the review side of the UI by changing the layout of the AddReviewFragment. I also homogenised the UI (putting the same font everywhere, changing the design of the list of events, change map icons), and I fixed some issues regarding the layouts of info fragments that weren't displayed correclty depending on the size of the screen. Finally, my last job was to change the icon of the app.
+I am really proud of my team, I think we did a good job and really put ourselves into this project. I am very happy with the resulting app we came up with. We can maybe fix some small details until next Friday, but for me it is ready for the contest.
+
 # Souleyman
 This sprint I kept working on the chat feature, but due to other deadlines in my schedule, I struggled to go at the pace of the rest of the group so I couldn't merge and spent half of my time trying to resolve conflict as the main branch kept getting updated before I could merge.
 
