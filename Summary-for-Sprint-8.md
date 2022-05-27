@@ -45,4 +45,4 @@ Overall the sprint went relatively smoothly, I simply wasn't as available as oth
 
 # Overall team
 
-As always, we manage to organize the team very well. We are efficient in our meetings, and we focus on the most valuable feature: the UI of the app. Our designers have done an incredible job, and we are reading to present a beautiful app. This week was quite particular since we did not have mandatory tasks. Suprisingly, we all had some ideas of improvement, and the organization went smooth.
+As always, we manage to organize the team very well. We are efficient in our meetings, and we focus on the most valuable feature: the UI of the app. Our designers have done an incredible job, and we are ready to present a beautiful app. This week was quite particular since we did not have mandatory tasks. Suprisingly, we all had some ideas of improvement, and the organization went smooth.
