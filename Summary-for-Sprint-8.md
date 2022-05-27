@@ -37,7 +37,7 @@ I am really proud of my team, I think we did a good job and really put ourselves
 # Souleyman
 This sprint I kept working on the chat feature, but due to other deadlines in my schedule, I struggled to go at the pace of the rest of the group and had to deal with many conflicts as the main branch was updated very frequently.
 
-I finished the UI and I am also finalizing the chat feature I just need to test it throroughly, I merged my first branch with the UI updates for the app, however I am unable to merge my second branch containing the view logic, and its changes due to aforementioned conflicts, but I still overall finished what I planned to do.
+I finished the UI updates as it was the main concern of this sprint, and I am also finalizing the chat feature I just need to test it throroughly, I merged my first branch with the UI updates for the app, however I am unable to merge my second branch containing the view logic, and its changes due to aforementioned conflicts, but I still overall finished what I planned to do.
 
 I also fixed a couple of bugs in our res files that would make the build fail.
 
