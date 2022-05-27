@@ -2,6 +2,8 @@
 
 # Emilien
 
+This week I did not have so many tasks to do, since we didn't want to add new features, and they were all UI related. I was free to spend a lot of time to try different things out and see what looked the best. I was responsible for unifying the colors in the app, creating the new splash screen, and adding some grades directly in the reviewable list. The code was really straightforward and most of the time was spent on the internet looking for backgrounds, ideas and on gimp to adapt them to our app. 
+
 # Julien
 
 # Mathias 
