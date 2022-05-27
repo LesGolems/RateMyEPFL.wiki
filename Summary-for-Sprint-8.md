@@ -35,13 +35,13 @@ For the second week, I finished the review side of the UI by changing the layout
 I am really proud of my team, I think we did a good job and really put ourselves into this project. I am very happy with the resulting app we came up with. We can maybe fix some small details until next Friday, but for me it is ready for the contest.
 
 # Souleyman
-This sprint I kept working on the chat feature, but due to other deadlines in my schedule, I struggled to go at the pace of the rest of the group so I couldn't merge and spent half of my time trying to resolve conflict as the main branch kept getting updated before I could merge.
+This sprint I kept working on the chat feature, but due to other deadlines in my schedule, I struggled to go at the pace of the rest of the group and had to deal with many conflicts as the main branch was updated very frequently.
 
-I finished the UI and I am also finalizing the chat feature, however I am unable to merge my second brach and its changes due to aforementioned conflicts, but I still merged the UI updates, as well as the requested changes from the code review.
+I finished the UI and I am also finalizing the chat feature I just need to test it throroughly, I merged my first branch with the UI updates for the app, however I am unable to merge my second branch containing the view logic, and its changes due to aforementioned conflicts, but I still overall finished what I planned to do.
 
 I also fixed a couple of bugs in our res files that would make the build fail.
 
-Other than that the sprint went relatively smoothly, I simply wasn't as available as other sprints due to my classes workload getting heavy so my second set of tasks isn't quite finished yet, but I've still managed to do the majority of what I planned.
+Overall the sprint went relatively smoothly, I simply wasn't as available as other previous sprints due to my personal workload getting heavy for the end of the semester, but I've still managed to do the majority of what I planned and merged dozen of new UI files to the main branch.
 
 # Overall team
 
