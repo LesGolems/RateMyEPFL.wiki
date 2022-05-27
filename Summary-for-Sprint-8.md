@@ -1,5 +1,7 @@
 # Alexandre (Scrum Master)
 
+During this sprint, I focused on the loading of the data. I manage to load the whole dataset of courses, and I replace the database conversion with kotlin serialization. On the other hand, I implemented the loading animation for images and lists. Since it is a huge feature, I only merged half of what I did, and the rest should be merged by the end of the week. In particular, this feature moves the logic of catching the error in the view part, and not in the model part as it was previously.
+
 # Emilien
 
 This week I did not have so many tasks to do, since we didn't want to add new features, and they were all UI related. I was free to spend a lot of time to try different things out and see what looked the best. I was responsible for unifying the colors in the app, creating the new splash screen, and adding some grades directly in the reviewable list. The code was really straightforward and most of the time was spent on the internet looking for backgrounds, ideas and on gimp to adapt them to our app. 
