@@ -6,6 +6,12 @@ This week I did not have so many tasks to do, since we didn't want to add new fe
 
 # Julien
 
+This sprint, my task was to enrich the home page with a feed of subjects, that are inspired from Reddit posts. This was definitely my most intense sprint in terms of work. As I added new models to reflect the addition of the subjects/comments, I had first to re-use most of the code from the reviews and move it to a super-class to avoid duplication. Some issues appeared when implementing the serialization of the new classes added, as the ID kept recalculating when the reviews/subjects/comments were fetched. 
+
+I also added a podium of the best karma users, which was originally at the top of the home page but which we moved to a separate view after discussing it with the group.
+
+I finally finished the sprint by a little improvement of the UI, that displays an indication to the user whenever a list of reviews/subjects/comments/photos is empty.
+
 # Mathias 
 
 I started the sprint by adding a simple admin feature that allows to delete reviews from the app. This can be used to remove troll reviews. 
